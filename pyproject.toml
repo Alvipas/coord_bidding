@@ -1,0 +1,23 @@
+[project]
+name = "coord-bidding"
+version = "0.1.0"
+description = "Implementation of Löhndorf & Wozabal (2022) — coordinated multimarket bidding of grid energy storage"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "cvxpy>=1.4",
+    "jupyterlab>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.1",
+    "ipython>=8.0",
+]
